@@ -1,5 +1,7 @@
 # MFA Login System
 
+[![MFA Login System CI](https://github.com/shivling-jangam/mfa-login-system/actions/workflows/ci.yml/badge.svg)](https://github.com/shivling-jangam/mfa-login-system/actions/workflows/ci.yml)
+
 A security-engineering portfolio project: a login service with Argon2id password hashing, TOTP
 multi-factor authentication, single-use recovery codes, account lockout, expiring sessions and an
 audit log, plus a password strength checker and generator. It has a FastAPI service, SQLite storage
@@ -75,3 +77,14 @@ curl -s -X POST http://127.0.0.1:8000/mfa/setup -H "Authorization: Bearer TOKEN"
 
 ## Future improvements
 WebAuthn/passkeys, IP rate limiting, password reset by email, breach-list checks (k-anonymity API), HTTPS reverse-proxy example, schema migrations.
+
+## Dashboard Screenshots
+
+### Dashboard Overview
+![Dashboard overview](docs/images/dashboard-overview.png)
+
+### Account and MFA
+![Account and MFA](docs/images/mfa-account.png)
+
+### Password Tools
+![Password tools](docs/images/password-tools.png)

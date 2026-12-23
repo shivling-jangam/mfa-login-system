@@ -5,3 +5,12 @@ __pycache__/
 *.db
 .env
 *.key
+
+# Ignore accidental nested project copy
+/mfa-login-system/
+
+# Additional Python and environment files
+venv/
+*.py[cod]
+.env.*
+!.env.example
