@@ -90,3 +90,14 @@ WebAuthn/passkeys, IP rate limiting, password reset by email, breach-list checks
 
 ### Password Tools
 ![Password tools](docs/images/password-tools.png)
+
+
+## 👨‍💻 Author
+
+**Shivling Jangam**  
+B.Tech AI & ML Student | Aspiring SOC Analyst
+
+- GitHub: [@shivling-jangam](https://github.com/shivling-jangam)
+- LinkedIn: [Shivling Jangam](https://www.linkedin.com/in/shivling-jangam-55a37a415/)
+
+Built as a hands-on cybersecurity portfolio project to demonstrate secure authentication, MFA implementation, and security engineering fundamentals.
